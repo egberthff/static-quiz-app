@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Quiz App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container" id="app" aria-live="polite">
+    <h1 class="title">Simple Multiple Choice Quiz</h1>
+
+    <section id="quiz" class="card">
+      <div id="partial-score" class="partial-score" aria-live="polite">Score: 0 / 1</div>
+      <div id="progress" class="progress">Question <span id="current-num">1</span> / <span id="total-num">1</span></div>
+      <div id="question-area">
+        <h2 id="question" class="question">Question text</h2>
+        <div id="choices" class="choices" role="list"></div>
+      </div>
+
+      <div class="controls">
+        <button id="next-btn" class="btn primary" disabled>Next</button>
+        <button id="restart-btn" class="btn" hidden>Restart</button>
+      </div>
+    </section>
+
+    <section id="result" class="card hidden" aria-hidden="true">
+      <h2>Quiz Complete</h2>
+      <p id="final-score">You scored 0 / 0</p>
+      <button id="result-restart" class="btn primary">Try Again</button>
+    </section>
+
+    <footer class="footer">Built with HTML, CSS & JavaScript — accessible and simple.</footer>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
